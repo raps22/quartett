@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Düsenjet Quartett</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Düsenjet Quartett</h1>
+        <p>1 Spieler gegen bis zu 3 Computer</p>
+    </header>
+
+    <main>
+
+        <section id="game-setup">
+            <h2>Spiel starten</h2>
+            <label>Computer-Gegner:
+                <select id="cpuCount">
+                    <option value="1">1 Gegner</option>
+                    <option value="2">2 Gegner</option>
+                    <option value="3">3 Gegner</option>
+                </select>
+            </label>
+            <button id="startGameBtn">Spiel starten</button>
+        </section>
+
+        <section id="game-area" class="hidden">
+
+            <div id="status-bar">
+                <div id="player-stats"></div>
+            </div>
+
+            <div id="card-area">
+                <div id="player-card" class="card"></div>
+                <div id="cpu-cards"></div>
+            </div>
+
+            <div id="attribute-selection" class="hidden">
+                <h3>Attribut wählen</h3>
+                <div id="attribute-buttons"></div>
+            </div>
+
+            <div id="result-area" class="hidden"></div>
+
+            <button id="nextRoundBtn" class="hidden">Nächste Runde</button>
+
+        </section>
+
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
