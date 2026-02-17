@@ -5,7 +5,7 @@
 const jets = [
     {
         name: "Messerschmitt Me 262",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0f/Me_262_flying.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/2/27/Me_262_flight_show_at_ILA_2006.jpg",
         speed: 870,
         span: 12.6,
         length: 10.6,
@@ -16,7 +16,7 @@ const jets = [
     },
     {
         name: "Gloster Meteor",
-        img: "https://upload.wikimedia.org/wikipedia/commons/4/4d/Gloster_Meteor_TT20_in_flight_1980.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 965,
         span: 11.3,
         length: 12.6,
@@ -27,7 +27,7 @@ const jets = [
     },
     {
         name: "F-86 Sabre",
-        img: "https://upload.wikimedia.org/wikipedia/commons/1/1e/F-86_Sabre_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1106,
         span: 11.3,
         length: 11.4,
@@ -38,7 +38,7 @@ const jets = [
     },
     {
         name: "MiG-15",
-        img: "https://upload.wikimedia.org/wikipedia/commons/5/5d/MiG-15_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1075,
         span: 10.1,
         length: 10.1,
@@ -49,7 +49,7 @@ const jets = [
     },
     {
         name: "F-100 Super Sabre",
-        img: "https://upload.wikimedia.org/wikipedia/commons/3/3a/F-100_Super_Sabre_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1390,
         span: 11.8,
         length: 15.2,
@@ -60,7 +60,7 @@ const jets = [
     },
     {
         name: "MiG-19",
-        img: "https://upload.wikimedia.org/wikipedia/commons/9/9d/MiG-19_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1450,
         span: 9.0,
         length: 12.5,
@@ -71,7 +71,7 @@ const jets = [
     },
     {
         name: "F-104 Starfighter",
-        img: "https://upload.wikimedia.org/wikipedia/commons/3/3e/F-104_Starfighter_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2125,
         span: 6.7,
         length: 16.7,
@@ -82,7 +82,7 @@ const jets = [
     },
     {
         name: "MiG-21",
-        img: "https://upload.wikimedia.org/wikipedia/commons/4/4c/MiG-21_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2175,
         span: 7.2,
         length: 15.8,
@@ -93,7 +93,7 @@ const jets = [
     },
     {
         name: "F-4 Phantom II",
-        img: "https://upload.wikimedia.org/wikipedia/commons/1/1b/F-4_Phantom_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2370,
         span: 11.7,
         length: 19.2,
@@ -104,7 +104,7 @@ const jets = [
     },
     {
         name: "MiG-23",
-        img: "https://upload.wikimedia.org/wikipedia/commons/8/8b/MiG-23_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2440,
         span: 14.0,
         length: 16.7,
@@ -115,7 +115,7 @@ const jets = [
     },
     {
         name: "F-14 Tomcat",
-        img: "https://upload.wikimedia.org/wikipedia/commons/6/6d/F-14_Tomcat_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2485,
         span: 19.5,
         length: 19.1,
@@ -126,7 +126,7 @@ const jets = [
     },
     {
         name: "MiG-25",
-        img: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Mig-25.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 3000,
         span: 14.0,
         length: 23.8,
@@ -137,7 +137,7 @@ const jets = [
     },
     {
         name: "F-15 Eagle",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0e/F-15C_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2650,
         span: 13.1,
         length: 19.4,
@@ -148,7 +148,7 @@ const jets = [
     },
     {
         name: "MiG-29",
-        img: "https://upload.wikimedia.org/wikipedia/commons/8/8c/Mikoyan_MiG-29_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2450,
         span: 11.4,
         length: 17.3,
@@ -159,7 +159,7 @@ const jets = [
     },
     {
         name: "F-16 Fighting Falcon",
-        img: "https://upload.wikimedia.org/wikipedia/commons/7/7f/F-16_June_2008.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2400,
         span: 9.8,
         length: 15.0,
@@ -170,7 +170,7 @@ const jets = [
     },
     {
         name: "Su-27 Flanker",
-        img: "https://upload.wikimedia.org/wikipedia/commons/5/5c/Sukhoi_Su-27SKM_at_MAKS-2005_airshow.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2500,
         span: 14.7,
         length: 21.9,
@@ -181,7 +181,7 @@ const jets = [
     },
     {
         name: "F/A-18 Hornet",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0b/FA-18_Hornet_VFA-41.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1915,
         span: 12.3,
         length: 17.1,
@@ -192,7 +192,7 @@ const jets = [
     },
     {
         name: "MiG-31",
-        img: "https://upload.wikimedia.org/wikipedia/commons/3/3a/MiG-31_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 3000,
         span: 13.5,
         length: 22.7,
@@ -203,7 +203,7 @@ const jets = [
     },
     {
         name: "F-117 Nighthawk",
-        img: "https://upload.wikimedia.org/wikipedia/commons/4/4d/F-117_Nighthawk_Farewell.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1100,
         span: 13.2,
         length: 20.1,
@@ -214,7 +214,7 @@ const jets = [
     },
     {
         name: "Su-33",
-        img: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sukhoi_Su-33_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2300,
         span: 14.7,
         length: 21.9,
@@ -225,7 +225,7 @@ const jets = [
     },
     {
         name: "F-22 Raptor",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0d/F-22_Raptor_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2410,
         span: 13.6,
         length: 18.9,
@@ -236,7 +236,7 @@ const jets = [
     },
     {
         name: "Eurofighter Typhoon",
-        img: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Eurofighter_Typhoon_-_RIAT_2016_%2828107077170%29.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2495,
         span: 10.9,
         length: 15.9,
@@ -247,7 +247,7 @@ const jets = [
     },
     {
         name: "Su-35",
-        img: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Sukhoi_Su-35S_in_flight.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 2400,
         span: 15.3,
         length: 21.9,
@@ -258,7 +258,7 @@ const jets = [
     },
     {
         name: "F-35 Lightning II",
-        img: "https://upload.wikimedia.org/wikipedia/commons/6/6d/F-35A_flight_%28cropped%29.jpg",
+        img: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/F-86F.jpg/1280px-F-86F.jpg",
         speed: 1930,
         span: 10.7,
         length: 15.7,
